@@ -1,0 +1,8 @@
+{
+  "name": "GunnersHub – Arsenal Fans Community",
+  "description": "Pusat informasi, jadwal pertandingan, nobar, football gathering, dan turnamen komunitas penggemar Arsenal FC di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
